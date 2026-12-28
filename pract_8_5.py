@@ -20,4 +20,4 @@ while True:
 if count > 0:
     print("Опрошено:", count)
     print("Средний возраст:", round(age_sum / count, 1))
-    print(f"Младший: {youngest}, старший: {oldest}")
+    print("Младший:", youngest, ", старший:", oldest)
